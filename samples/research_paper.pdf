@@ -1,0 +1,59 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Contents 6 0 R /Resources << /Font << /F1 4 0 R /F2 5 0 R >> >> >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Times-Roman >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Times-Bold >>
+endobj
+6 0 obj
+<< /Length 2141 >>
+stream
+BT
+/F1 9 Tf 1 0 0 1 64 780 Tm (Journal of Applied Document Systems, Vol. 12, 2025) Tj
+/F2 19 Tf 1 0 0 1 64 750 Tm (Hybrid Rule and Language Model Extraction) Tj
+/F2 19 Tf 1 0 0 1 64 726 Tm (for Scanned Business Documents) Tj
+/F1 12 Tf 1 0 0 1 64 698 Tm (Amara Lindqvist, Tomas Okafor and Priya Venn) Tj
+/F1 10 Tf 1 0 0 1 64 682 Tm (Department of Computing, Halden University) Tj
+/F1 10 Tf 1 0 0 1 64 668 Tm (DOI: 10.5555/jads.2025.0147) Tj
+/F2 12 Tf 1 0 0 1 64 636 Tm (Abstract) Tj
+/F1 10 Tf 1 0 0 1 64 618 Tm (Extracting fields from scanned documents is usually done with either hand-written rules or large) Tj
+/F1 10 Tf 1 0 0 1 64 604 Tm (language models. Rules are fast but brittle, while models are flexible but slow and costly. We present) Tj
+/F1 10 Tf 1 0 0 1 64 590 Tm (a hybrid pipeline that runs rules first and sends only unresolved fields to a model. On a fictional set of) Tj
+/F1 10 Tf 1 0 0 1 64 576 Tm (1,200 pages, the hybrid approach matched model-only accuracy with far fewer model requests.) Tj
+/F1 10 Tf 1 0 0 1 64 552 Tm (Keywords: document understanding, OCR, information extraction, language models) Tj
+/F2 12 Tf 1 0 0 1 64 520 Tm (1. Introduction) Tj
+/F1 10 Tf 1 0 0 1 64 502 Tm (Organisations still receive a large share of invoices, certificates and forms as scans. Manual entry) Tj
+/F1 10 Tf 1 0 0 1 64 488 Tm (is slow and error-prone. Earlier systems relied on templates, which fail when a layout changes.) Tj
+/F1 10 Tf 1 0 0 1 64 474 Tm (We show that simple label rules resolve most fields, leaving a small remainder for a model.) Tj
+/F2 12 Tf 1 0 0 1 64 442 Tm (2. Method) Tj
+/F1 10 Tf 1 0 0 1 64 424 Tm (Each page is recognised, grouped into visual rows, and matched against label patterns. A field is) Tj
+/F1 10 Tf 1 0 0 1 64 410 Tm (accepted when both the pattern and the recognition confidence are high. All other fields are requested) Tj
+/F1 10 Tf 1 0 0 1 64 396 Tm (together in one call, while a second call writes the summary at the same time.) Tj
+/F2 12 Tf 1 0 0 1 64 364 Tm (References) Tj
+/F1 9 Tf 1 0 0 1 64 346 Tm ([1] A. Lindqvist. Reading order in noisy scans. Halden University Press, 2023.) Tj
+ET
+endstream
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000251 00000 n 
+0000000323 00000 n 
+0000000394 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+2587
+%%EOF
