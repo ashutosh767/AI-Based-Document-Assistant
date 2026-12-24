@@ -1,0 +1,150 @@
+[
+ {
+  "image": "invoice.webp",
+  "aspect": 0.7879,
+  "fields": [
+   {
+    "label": "Vendor",
+    "value": "Northwind Paper Supply Ltd",
+    "box": [
+     0.0713,
+     0.0571,
+     0.4051,
+     0.0233
+    ]
+   },
+   {
+    "label": "Invoice number",
+    "value": "NPS-2026-0418",
+    "box": [
+     0.7866,
+     0.1676,
+     0.1372,
+     0.0114
+    ]
+   },
+   {
+    "label": "Invoice date",
+    "value": "18 November 2026",
+    "box": [
+     0.7606,
+     0.1924,
+     0.1638,
+     0.0119
+    ]
+   },
+   {
+    "label": "Due date",
+    "value": "18 December 2026",
+    "box": [
+     0.7612,
+     0.2171,
+     0.1632,
+     0.0119
+    ]
+   },
+   {
+    "label": "Total",
+    "value": "£600.00",
+    "box": [
+     0.8392,
+     0.5467,
+     0.0732,
+     0.0124
+    ]
+   }
+  ]
+ },
+ {
+  "image": "id_card.webp",
+  "aspect": 1.5784,
+  "fields": [
+   {
+    "label": "Full name",
+    "value": "ELENA MARIS VALEHART",
+    "box": [
+     0.3262,
+     0.2626,
+     0.4969,
+     0.0306
+    ]
+   },
+   {
+    "label": "Date of birth",
+    "value": "14 MAR 1994",
+    "box": [
+     0.3281,
+     0.4008,
+     0.1519,
+     0.0296
+    ]
+   },
+   {
+    "label": "ID number",
+    "value": "ARD-7741-0926",
+    "box": [
+     0.6538,
+     0.536,
+     0.1806,
+     0.0296
+    ]
+   },
+   {
+    "label": "Expires",
+    "value": "01 JUN 2033",
+    "box": [
+     0.6544,
+     0.6732,
+     0.1456,
+     0.0286
+    ]
+   }
+  ]
+ },
+ {
+  "image": "transcript.webp",
+  "aspect": 0.7879,
+  "fields": [
+   {
+    "label": "Student",
+    "value": "Rohan Iyer Mathews",
+    "box": [
+     0.2582,
+     0.1567,
+     0.1951,
+     0.016
+    ]
+   },
+   {
+    "label": "Institution",
+    "value": "Westbrook Institute of Technology",
+    "box": [
+     0.2368,
+     0.0623,
+     0.5214,
+     0.0242
+    ]
+   },
+   {
+    "label": "Program",
+    "value": "Bachelor of Science in Computer Science",
+    "box": [
+     0.2588,
+     0.2095,
+     0.3791,
+     0.016
+    ]
+   },
+   {
+    "label": "Date issued",
+    "value": "30 June 2026",
+    "box": [
+     0.2582,
+     0.2372,
+     0.1203,
+     0.0121
+    ]
+   }
+  ]
+ }
+]

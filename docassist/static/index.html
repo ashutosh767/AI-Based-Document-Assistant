@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Document Assistant</title>
+<meta name="description" content="Read invoices, ID cards and academic documents, check the key details, and keep them searchable.">
+<meta name="theme-color" content="#0a4f3c">
+<link rel="icon" href="/static/icon.svg">
+<link rel="preload" href="/static/vendor/funnel-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<header class="bar desk" id="bar" hidden>
+  <a class="brand" href="#/">Document Assistant</a>
+  <nav aria-label="Main">
+    <a href="#/" data-nav="library">Documents</a>
+    <a href="#/account" data-nav="account">Account</a>
+  </nav>
+  <button type="button" class="link" id="logout">Sign out</button>
+</header>
+<main id="view" tabindex="-1"></main>
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+<dialog id="dialog"></dialog>
+<noscript>This app needs JavaScript.</noscript>
+<script type="module" src="/static/app.js"></script>
+</body>
+</html>
